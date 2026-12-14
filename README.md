@@ -22,3 +22,4 @@ Built solo by **Chandru Velkumar** for **TinyFish Ã— GDG Build Day** at VIT V
 ``````powershell
 python -m venv venv
 .\venv\Scripts\python.exe -m pip install -r requirements.txt
+
